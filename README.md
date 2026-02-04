@@ -61,3 +61,12 @@ Contact/demo notes
 
 - The Streamlit demo is at `src/app.py`; run `streamlit run src/app.py` and upload `data/prices.parquet` when prompted.
 
+Comparison results (automatically generated)
+
+After running `src/compare.py`, outputs are saved to `outputs/`. Example results from the demo run:
+
+- Momentum (6-month lookback, top-10): CAGR=28.50%, Sharpe=1.16, Max Drawdown=-39.73%
+- Mean-Reversion (20-day lookback, top-10): CAGR=16.29%, Sharpe=0.68, Max Drawdown=-54.07%
+
+See `outputs/comparison.png` and `outputs/strategy_stats.csv` for full details.
+
