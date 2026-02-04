@@ -70,3 +70,16 @@ After running `src/compare.py`, outputs are saved to `outputs/`. Example results
 
 See `outputs/comparison.png` and `outputs/strategy_stats.csv` for full details.
 
+**Demo**
+
+Preview the strategy in action (animated):
+
+![Cumulative Performance](outputs/cumulative.gif)
+
+Quick demo steps:
+
+- Open the Streamlit app: `streamlit run src/app.py` and upload `data/prices.parquet` (or use the default loaded file).
+- Use sliders to change lookback and top-N, click `Run Backtest` and download the trade table or cumulative CSV.
+
+See `PRESENTATION.md` for a short 2-minute walkthrough script and talking points you can use when presenting this project.
+
