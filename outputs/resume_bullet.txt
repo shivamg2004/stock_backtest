@@ -1,0 +1,1 @@
+Developed a Python momentum backtest (top-10 monthly rebalanced) — CAGR=28.50%, Sharpe=1.16, MaxDD=-39.7%.
