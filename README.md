@@ -1,5 +1,4 @@
 # Stock Backtest Project
-
 Quick start
 
 1. Create a virtual environment and install dependencies:
