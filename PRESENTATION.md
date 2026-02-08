@@ -1,7 +1,7 @@
 Presentation — 2-minute walkthrough
 
 1) Opening (20s)
-- One-liner: "This is a resume-ready momentum backtest built in Python; it compares a 6-month momentum top-10 strategy with a simple mean-reversion baseline and includes a demo dashboard." 
+- One-liner: " it compares a 6-month momentum top-10 strategy with a simple mean-reversion baseline and includes a demo dashboard." 
 - Show the GIF (`outputs/cumulative.gif`) as a hook.
 
 2) Data & Setup (20s)
