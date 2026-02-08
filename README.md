@@ -1,7 +1,5 @@
 # Stock Backtest Project
 
-Resume-ready stock market analysis and strategy backtest.
-
 Quick start
 
 1. Create a virtual environment and install dependencies:
